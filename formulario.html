@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulario de Información - Bono de Desarrollo Humano</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="contenedor formulario">
+
+        <h2>Solicitud de Información</h2>
+        <h3>Bono de Desarrollo Humano</h3>
+
+        <p>Por favor ingresa tus datos para que podamos enviarte la información actualizada sobre cómo postular al Bono de Desarrollo Humano.</p>
+
+        <form action="#" method="post">
+
+            <label for="nombre">Nombre completo:</label>
+            <input type="text" id="nombre" name="nombre" required>
+
+            <label for="cedula">Número de cédula:</label>
+            <input type="text" id="cedula" name="cedula" pattern="[0-9]{10}" required>
+
+            <label for="correo">Correo electrónico:</label>
+            <input type="email" id="correo" name="correo" required>
+
+            <label for="telefono">Número de teléfono:</label>
+            <input type="tel" id="telefono" name="telefono" pattern="[0-9]{10}" required>
+
+            <label for="provincia">Provincia donde resides:</label>
+            <select id="provincia" name="provincia" required>
+                <option value="">Selecciona una provincia</option>
+                <option>Azuay</option>
+                <option>Bolívar</option>
+                <option>Cañar</option>
+                <option>Carchi</option>
+                <option>Chimborazo</option>
+                <option>Cotopaxi</option>
+                <option>El Oro</option>
+                <option>Esmeraldas</option>
+                <option>Galápagos</option>
+                <option>Guayas</option>
+                <option>Imbabura</option>
+                <option>Loja</option>
+                <option>Los Ríos</option>
+                <option>Manabí</option>
+                <option>Morona Santiago</option>
+                <option>Napo</option>
+                <option>Orellana</option>
+                <option>Pastaza</option>
+                <option>Pichincha</option>
+                <option>Santa Elena</option>
+                <option>Santo Domingo</option>
+                <option>Sucumbíos</option>
+                <option>Tungurahua</option>
+                <option>Zamora Chinchipe</option>
+            </select>
+
+            <label for="mensaje">Comentarios adicionales (opcional):</label>
+            <textarea id="mensaje" name="mensaje" rows="4"></textarea>
+
+            <button type="submit" class="boton-redireccion">Enviar Información</button>
+        </form>
+
+        <a href="index.html" class="volver">← Regresar a la página principal</a>
+
+    </div>
+
+</body>
+</html>
